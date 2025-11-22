@@ -1,0 +1,1 @@
+{"baudrate": "9600", "com_port": "/dev/ttyS5", "temp_range": "-10 /+50", "fold": true, "pid": [6, 7, 4], "current_off": true}

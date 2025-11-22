@@ -1,0 +1,6 @@
+numpy
+matplotlib
+pyserial
+
+# Tkinter - należy zainstalować osobno przez apt:
+# sudo apt install python3-tk
